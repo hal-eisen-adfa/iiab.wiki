@@ -21,4 +21,4 @@ curl iiab.io/risky.txt | bash -s 4073
 -
 
 HJE: I might want to make a Dockerfile to capture all this. I don't think I want to do it in GitHub Actions. Need to think more.
-Thinking more about this, Docker probably isn't good enough because I doubt it can fake the wifi device for a full test. I'm going to need a proper VM.
+Thinking more about this, Docker probably isn't good enough because I doubt it can fake the wifi device for a full test. I'm going to need a proper VM. Do I want to use "cloud-init"?
